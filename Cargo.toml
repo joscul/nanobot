@@ -1,0 +1,16 @@
+[package]
+name = "nanobot"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "nanobot"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json", "rustls-tls"], default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+dotenvy = "0.15"
